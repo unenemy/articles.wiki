@@ -22,8 +22,35 @@ Angular.JS is a great framework for building SPAs (single page applications). Su
 
 ## Source code
 
+To use this libraries in your projects you can download the source code from official sites ([Famo.us](http://famo.us), [Famo.us/Angular](https://famo.us/integrations/angular/), [Angular.js](https://angularjs.org/)). This is usually the simplest way to make it work. But when the version changes you'll need to change the files with libraries with new versions. And this is a pain.
+
 ## Integration with Rails
+
+Sure, you can accept this pain (or don't even care about new versions) but this will let you know about it in some time.. maybe a month, maybe a year, but sure it will.
+But we're rubyists here, (aren't we?), so, we've created a simple gem for including Famo.us and integration it with Angular with ease.
+Source code can be found here https://github.com/42gems/famous-angular-rails
 
 ### Integration of Famo.us with Rails application
 
+To include this gem in your Ruby On Rails application just insert this line to your gemfile:
+
+``` ruby
+gem 'famous-angular-rails'
+```
+
+Famo.us needs us to establish some initial styles for all the pages, so the view will be shown as expected.
+In your application.css file add this line:
+```css
+/*
+ *= require famous-angular
+ */
+```
+
+To use only Famo.US add this line to your application.js file:
+
+```js
+//= require famous
+```
+
+Now you're free to use any Famo.us parts in your application.
 ### Integration of Angular.js and Famo.us with Rails application
