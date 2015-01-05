@@ -53,4 +53,43 @@ To use only Famo.US add this line to your application.js file:
 ```
 
 Now you're free to use any Famo.us parts in your application.
+
+Here is a small example taken from Famo.us university.
+
+```js
+var Engine = famous.core.Engine
+var Surface = famous.core.Surface
+
+var mainContext = Engine.createContext();
+
+var firstSurface = new Surface({
+  content: "<h3>Hi!</h3><p>I'm a surface!<br>I live inside a context.</p><p>You can add <b>HTML</b> content to me and style me with <b>CSS!</b></p>",
+  size: [200, 200],
+  properties: {
+    backgroundColor: 'rgb(240, 238, 233)',
+    textAlign: 'center',
+    padding: '5px',
+    border: '2px solid rgb(210, 208, 203)',
+    marginTop: '50px',
+    marginLeft: '50px'
+  }
+});
+
+mainContext.add(firstSurface);
+```
+
+
 ### Integration of Angular.js and Famo.us with Rails application
+
+Integration with Angular will take a little more lines of code to be added.
+For this you'll also need to require angular.js library **before** famous and famous-angular files.
+We recommend using [angularjs-rails](https://github.com/hiravgandhi/angularjs-rails).
+With this gem you should add to your application.js the following:
+
+```js
+//= require angular
+//= require famous
+//= require famous-angular
+```
+
+Full example of usage Famo.us with Angular.JS in Rails 4 application can be found [here](https://github.com/42gems/famous-angular-rails-example)
